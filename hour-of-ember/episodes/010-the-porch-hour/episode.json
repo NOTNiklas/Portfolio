@@ -1,0 +1,50 @@
+{
+  "number": 10,
+  "higgsfield": {
+    "keyframe_job": "f88aa7be-70e0-4749-8020-f259f30bee49",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. Steady rain falls over the lake, drops drip from the roof edge and make rings on the water at natural real-time speed; mist drifts slowly, the lantern flame flickers gently. The rocking chair does not move. Everything else is perfectly still. Nothing enters the frame. Audio: only steady summer rain heard from under a wooden porch roof, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "rain.mp3",
+      "id": "epidemic_sound:d5ef2621-7623-41fa-a47b-3290df8d0d36"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "rain.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Porch Hour | Summer Rain on a Lake Cabin Porch | 90 Minutes",
+    "description": "There is nowhere to be until the rain stops.\n\nSummer Rain on a Lake Cabin Porch: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "rain on porch",
+      "lake house",
+      "summer rain",
+      "relaxing",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

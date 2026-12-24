@@ -1,0 +1,58 @@
+{
+  "number": 3,
+  "higgsfield": {
+    "keyframe_job": "5697d219-6704-4372-b477-95657dcd6d98",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. The campfire burns continuously at natural real-time speed with lively flames and a few rising sparks; its reflection shimmers on small gentle ripples of the lake, thin smoke drifts. Everything else is perfectly still. Nothing enters the frame. Audio: only campfire crackling and calm lake water lapping, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "campfire.mp3",
+      "id": "epidemic_sound:951f2f06-5caa-4635-9c22-fec7c0d612e5"
+    },
+    {
+      "file": "lake.mp3",
+      "id": "epidemic_sound:387a80a3-74b2-489b-b459-a0a6b50706fc"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "campfire.mp3",
+        "gain_db": 0
+      },
+      {
+        "file": "lake.mp3",
+        "gain_db": -8
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Blue Hour | Campfire by an Alpine Lake | 90 Minutes",
+    "description": "The mountains have gone dark. The fire has not.\n\nCampfire by an Alpine Lake: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "campfire",
+      "lake ambience",
+      "crickets",
+      "night nature sounds",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

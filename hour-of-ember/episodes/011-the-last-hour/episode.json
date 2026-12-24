@@ -1,0 +1,50 @@
+{
+  "number": 11,
+  "higgsfield": {
+    "keyframe_job": "f21e3d08-51dd-40f4-9c5e-726301a59a4c",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. The embers pulse slowly with orange and red glow and the low flames lick calmly at natural real-time speed over the charred logs; a few tiny sparks rise. The logs do not move. Everything else is perfectly still. Nothing enters the frame. Audio: only very quiet low embers and occasional soft crackles, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "embers.mp3",
+      "id": "epidemic_sound:271a3687-18c1-4791-bd7c-bac8cee813a7"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "embers.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Last Hour | Glowing Embers, Low Fire | 90 Minutes",
+    "description": "The flames are nearly done. Stay until they are.\n\nGlowing Embers, Low Fire: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "embers",
+      "dark screen",
+      "low fire",
+      "deep sleep",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

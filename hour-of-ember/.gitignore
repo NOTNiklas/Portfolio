@@ -1,0 +1,6 @@
+# Medien sind zu gross fuer Git
+work/
+*.mp4
+*.wav
+*.mp3
+__pycache__/

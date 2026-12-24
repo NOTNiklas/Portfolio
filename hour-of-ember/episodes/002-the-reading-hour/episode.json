@@ -1,0 +1,50 @@
+{
+  "number": 2,
+  "higgsfield": {
+    "keyframe_job": "2d80c7fd-9c83-44af-a076-94bd8411f866",
+    "clip_job": "92b3e95c-d140-4ea4-9629-db093a855a53",
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. Rain falls steadily outside and drops run down the window panes at natural real-time speed; the candle flame sways very slightly, faint steam rises from the tea, leaves outside move a little. Everything else is perfectly still. Nothing enters the frame. Audio: only steady soft rain on a window heard from inside, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "rain.mp3",
+      "id": "epidemic_sound:f990bd2a-08a8-421a-a96f-eddd78adcea1"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "rain.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Reading Hour | Rain on the Library Window | 90 Minutes",
+    "description": "One candle, one open book, and the rain has the garden to itself.\n\nRain on the Library Window: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "rain on window",
+      "library ambience",
+      "reading",
+      "study",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

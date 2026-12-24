@@ -1,0 +1,50 @@
+{
+  "number": 7,
+  "higgsfield": {
+    "keyframe_job": "eabb7d74-600f-466d-a73a-a444db6e026d",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. Large snowflakes fall slowly and steadily, steam rises from the hot spring, a thin stream of water pours from the spout on the left into the pool, lantern reflections shimmer on soft ripples. Everything else is perfectly still. Nothing enters the frame. Audio: only a small stream of water trickling into a hot spring pool on a quiet snowy night, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "water.mp3",
+      "id": "epidemic_sound:552780f3-0e6f-4365-92ca-88e63a4963b0"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "water.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Snowfall Hour | Japanese Hot Spring in the Snow | 90 Minutes",
+    "description": "Snow lands on the water and is gone.\n\nJapanese Hot Spring in the Snow: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "onsen",
+      "japanese ambience",
+      "snowfall",
+      "water sounds",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

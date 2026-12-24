@@ -1,0 +1,58 @@
+{
+  "number": 4,
+  "higgsfield": {
+    "keyframe_job": "c0fdd4ef-961b-4ee4-9dd7-0f7ade7b27ac",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. The fire behind the glass door of the wood stove burns continuously at natural real-time speed; outside the window thick snow falls steadily; warm light flickers softly on the firewood and floor. Everything else is perfectly still. Nothing enters the frame. Audio: only a wood stove fire and muffled winter wind outside, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "stove.mp3",
+      "id": "epidemic_sound:8917723b-c304-49c4-a61a-bb333411d894"
+    },
+    {
+      "file": "wind.mp3",
+      "id": "epidemic_sound:3a53e840-b815-4ed4-a467-f9533b065905"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "stove.mp3",
+        "gain_db": 0
+      },
+      {
+        "file": "wind.mp3",
+        "gain_db": -8
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Snowed-In Hour | Wood Stove in a Snowstorm | 90 Minutes",
+    "description": "The path disappeared hours ago. There is enough wood for the night.\n\nWood Stove in a Snowstorm: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "snowstorm",
+      "wood stove",
+      "blizzard sounds",
+      "winter cabin",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

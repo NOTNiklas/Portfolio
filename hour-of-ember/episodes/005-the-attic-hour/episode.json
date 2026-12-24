@@ -1,0 +1,50 @@
+{
+  "number": 5,
+  "higgsfield": {
+    "keyframe_job": "46be8480-e201-4e12-b765-7f89cbab1f72",
+    "clip_job": "199087b5-283a-48f7-bfcb-73d144a2fdcb",
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. Heavy rain hits the slanted skylight and water streams down the glass at natural real-time speed; dark clouds barely move; the fairy lights glow steadily. Everything else is perfectly still. Nothing enters the frame. Audio: only heavy rain on a roof window heard from inside, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "rain.mp3",
+      "id": "epidemic_sound:db0a1b6d-f4bf-4866-952a-e7ac47b14fcc"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "rain.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Attic Hour | Heavy Rain on a Bedroom Skylight | 90 Minutes",
+    "description": "The whole storm is on the other side of the glass.\n\nHeavy Rain on a Bedroom Skylight: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "heavy rain",
+      "rain on roof",
+      "attic bedroom",
+      "sleep",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

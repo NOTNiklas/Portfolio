@@ -1,0 +1,50 @@
+{
+  "number": 9,
+  "higgsfield": {
+    "keyframe_job": "cfbd3410-ccc8-42d1-8fd9-f6e0c0ef14ec",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. The large wood fire in the carved stone fireplace burns continuously at natural real-time speed with strong steady flames; all candle flames sway very slightly; firelight flickers on the stone walls and rug. Everything else is perfectly still. Nothing enters the frame. Audio: only a large open fire crackling in a stone hall, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "fire.mp3",
+      "id": "epidemic_sound:4c34a487-e5bc-44eb-9d09-399f9baef907"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "fire.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Castle Hour | Castle Fireplace and Candlelight | 90 Minutes",
+    "description": "The guests have left the hall. The candles are still burning.\n\nCastle Fireplace and Candlelight: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "castle ambience",
+      "medieval",
+      "fireplace",
+      "candlelight",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

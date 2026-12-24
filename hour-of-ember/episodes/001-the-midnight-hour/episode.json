@@ -1,0 +1,50 @@
+{
+  "number": 1,
+  "higgsfield": {
+    "keyframe_job": "89e1c7a3-c95d-4f39-a8e4-f9d132b1f22a",
+    "clip_job": "e4df9368-0263-4bba-8dd9-767c28daf977",
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. The wood fire in the stone fireplace burns continuously at natural real-time speed with steady lively flames and small sparks; soft firelight flickers gently on the stones, the armchair and the floor. Everything else is perfectly still. Nothing enters the frame. Audio: only close dry wood fire crackling and soft pops in a quiet room, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "fire.mp3",
+      "id": "epidemic_sound:7140b0ea-47a9-4b14-a16b-2a6018081a0b"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "fire.mp3",
+        "gain_db": 0
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The Midnight Hour | Crackling Log Cabin Fireplace | 90 Minutes",
+    "description": "The fire has been going since dusk, and nobody else is awake.\n\nCrackling Log Cabin Fireplace: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "fireplace",
+      "crackling fire",
+      "log cabin",
+      "sleep sounds",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}

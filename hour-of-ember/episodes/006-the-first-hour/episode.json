@@ -1,0 +1,58 @@
+{
+  "number": 6,
+  "higgsfield": {
+    "keyframe_job": "f044f027-a8b8-4a40-ac97-69016971a2bc",
+    "clip_job": null,
+    "model": "minimax_h3",
+    "duration": 8,
+    "resolution": "2K",
+    "prompt": "Locked-off tripod shot, the camera never moves, no zoom, no cuts. The stream flows continuously towards the camera over the stones and small cascades at natural real-time speed; thin mist drifts slowly through the light rays, ferns tremble very slightly. Everything else is perfectly still. Nothing enters the frame. Audio: only a gentle forest stream and a few distant birds, no music, no voices."
+  },
+  "sounds": [
+    {
+      "file": "stream.mp3",
+      "id": "epidemic_sound:6ba4859f-d355-41bd-90fb-748bbf3f1b5f"
+    },
+    {
+      "file": "forest.mp3",
+      "id": "epidemic_sound:0b786387-a3f4-40a9-9fda-e44e4c99b68a"
+    }
+  ],
+  "render": {
+    "minutes": 90,
+    "width": 2560,
+    "height": 1440,
+    "fps": 24,
+    "crf": 20,
+    "max_mbps": 6,
+    "lufs": -20,
+    "clips": [
+      "clip.mp4"
+    ],
+    "audio": [
+      {
+        "file": "stream.mp3",
+        "gain_db": 0
+      },
+      {
+        "file": "forest.mp3",
+        "gain_db": -6
+      }
+    ]
+  },
+  "youtube": {
+    "title": "The First Hour | Forest Stream at Dawn | 90 Minutes",
+    "description": "The forest, before anyone arrives.\n\nForest Stream at Dawn: 90 minutes with no music, no voices and no mid-video surprises. For sleeping, reading or quiet work.\n\nHour of Ember is one quiet place for every hour. The picture was created with AI; the sound comes from real recordings.",
+    "tags": [
+      "forest stream",
+      "water sounds",
+      "birdsong",
+      "nature sounds",
+      "ambience",
+      "90 minutes"
+    ],
+    "category": "Entertainment",
+    "ai_disclosure": true,
+    "made_for_kids": false
+  }
+}
