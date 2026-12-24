@@ -2,7 +2,7 @@
   "number": 4,
   "higgsfield": {
     "keyframe_job": "c0fdd4ef-961b-4ee4-9dd7-0f7ade7b27ac",
-    "clip_job": null,
+    "clip_job": "c981fe45-2e27-4520-ae3e-91e926cc760d",
     "model": "minimax_h3",
     "duration": 8,
     "resolution": "2K",

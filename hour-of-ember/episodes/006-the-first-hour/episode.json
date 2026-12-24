@@ -2,7 +2,7 @@
   "number": 6,
   "higgsfield": {
     "keyframe_job": "f044f027-a8b8-4a40-ac97-69016971a2bc",
-    "clip_job": null,
+    "clip_job": "91a9a01c-f969-435c-8a7c-2472c6888f66",
     "model": "minimax_h3",
     "duration": 8,
     "resolution": "2K",
@@ -24,7 +24,7 @@
     "height": 1440,
     "fps": 24,
     "crf": 20,
-    "max_mbps": 6,
+    "max_mbps": 12,
     "lufs": -20,
     "clips": [
       "clip.mp4"
