@@ -60,21 +60,21 @@ const rd = s => s.split('\n').map(l => { const [jp, c, ...d] = l.split(' '); ret
 DX.verbs = rd(V); DX.adjs = rd(A);
 const row = {う:'わいうえお',く:'かきくけこ',ぐ:'がぎぐげご',す:'さしすせそ',つ:'たちつてと',ぬ:'なにぬねの',ぶ:'ばびぶべぼ',む:'まみむめも',る:'らりるれろ'};
 const TE = {う:'って',つ:'って',る:'って',む:'んで',ぶ:'んで',ぬ:'んで',く:'いて',ぐ:'いで',す:'して'};
-DX.formNames = {masu:'ます-Form (höflich)', te:'te-Form', ta:'ta-Form (Vergangenheit)', nai:'nai-Form (verneint)', pot:'Potentialform (können)', vol:'Absichtsform (lass uns)', ba:'ba-Form (wenn)', pass:'Passiv', dict:'Wörterbuchform'};
+DX.formNames = {masu:'ます-Form (höflich)', te:'te-Form', ta:'ta-Form (Vergangenheit)', nai:'nai-Form (verneint)', pot:'Potentialform (können)', vol:'Absichtsform (lass uns)', ba:'ba-Form (wenn)', pass:'Passiv', caus:'Kausativ (tun lassen)', causpass:'Kausativ-Passiv (tun müssen)', dict:'Wörterbuchform'};
 DX.conj = (v, f) => {
   const jp = v.jp, s = jp.slice(0, -1), e = jp.slice(-1);
   if (f === 'dict') return jp;
   if (v.c === '3') {
     const k = jp !== 'する', r = x => k ? `{来|${x[0]}}${x.slice(1)}` : x;
-    return k ? r({masu:'きます',te:'きて',ta:'きた',nai:'こない',pot:'こられる',vol:'こよう',ba:'くれば',pass:'こられる'}[f])
-             : {masu:'します',te:'して',ta:'した',nai:'しない',pot:'できる',vol:'しよう',ba:'すれば',pass:'される'}[f];
+    return k ? r({masu:'きます',te:'きて',ta:'きた',nai:'こない',pot:'こられる',vol:'こよう',ba:'くれば',pass:'こられる',caus:'こさせる',causpass:'こさせられる'}[f])
+             : {masu:'します',te:'して',ta:'した',nai:'しない',pot:'できる',vol:'しよう',ba:'すれば',pass:'される',caus:'させる',causpass:'させられる'}[f];
   }
-  if (v.c === '2') return s + {masu:'ます',te:'て',ta:'た',nai:'ない',pot:'られる',vol:'よう',ba:'れば',pass:'られる'}[f];
+  if (v.c === '2') return s + {masu:'ます',te:'て',ta:'た',nai:'ない',pot:'られる',vol:'よう',ba:'れば',pass:'られる',caus:'させる',causpass:'させられる'}[f];
   const te = jp.includes('{行|') ? 'って' : TE[e];
   if (f === 'te') return s + te;
   if (f === 'ta') return s + te.replace('て', 'た').replace('で', 'だ');
   const R = row[e];
-  return s + {masu:R[1]+'ます', nai:R[0]+'ない', pot:R[3]+'る', vol:R[4]+'う', ba:R[3]+'ば', pass:R[0]+'れる'}[f];
+  return s + {masu:R[1]+'ます', nai:R[0]+'ない', pot:R[3]+'る', vol:R[4]+'う', ba:R[3]+'ば', pass:R[0]+'れる', caus:R[0]+'せる', causpass:R[0]+(e === 'す' ? 'せられる' : 'される')}[f];
 };
 DX.why = (v, f) => {
   if (f === 'dict' && v.c !== '3') return v.c === '2' ? 'Gruppe 2 (ichidan): ます fällt weg, dafür kommt る.' : `Gruppe 1 (godan): Vor ます steht ein i-Laut. Er wird zum u-Laut, hier ${v.jp.slice(-1)}.`;
@@ -83,7 +83,7 @@ DX.why = (v, f) => {
   if (jp行(v) && (f === 'te' || f === 'ta')) return '行く ist die einzige Ausnahme: 行って und 行った.';
   const e = v.jp.slice(-1);
   if (f === 'te' || f === 'ta') return `Gruppe 1 mit Endung ${e}: ${e} wird zu ${f === 'te' ? TE[e] : TE[e].replace('て','た').replace('で','だ')}.`;
-  return `Gruppe 1 mit Endung ${e}: Der u-Laut wechselt in die ${ {masu:'i',nai:'a',pot:'e',vol:'o',ba:'e',pass:'a'}[f] }-Reihe${f === 'nai' && e === 'う' ? ' (う wird hier zu わ)' : ''}.`;
+  return `Gruppe 1 mit Endung ${e}: Der u-Laut wechselt in die ${ {masu:'i',nai:'a',pot:'e',vol:'o',ba:'e',pass:'a',caus:'a',causpass:'a'}[f] }-Reihe${'nai pass caus causpass'.includes(f) && e === 'う' ? ' (う wird hier zu わ)' : ''}.`;
 };
 const jp行 = v => v.jp.includes('{行|');
 DX.adjForms = {neg:'verneint', past:'Vergangenheit', negpast:'Vergangenheit, verneint', te:'verbindend (und)'};

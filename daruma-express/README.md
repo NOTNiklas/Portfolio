@@ -1,16 +1,18 @@
 # Daruma Express
 
-Eine Japanisch-Lernapp auf Deutsch, aufgebaut als Bahnreise: 7 Linien, 55 Stationen, jede mit Erklärung, Übungen und Stempel. Dazu Widgets für den Home-Bildschirm, wie man sie von Duolingo kennt.
+Eine Japanisch-Lernapp auf Deutsch, aufgebaut als Bahnreise: 8 Linien, 63 Stationen, jede mit Erklärung, Übungen und Stempel. Dazu Widgets für den Home-Bildschirm, wie man sie von Duolingo kennt.
 
 ## Was drin ist
 
 | Bereich | Inhalt |
 | --- | --- |
-| Lernstoff | 55 Stationen, 758 Wörter, 320 Sätze, 153 Kanji, 14 Geschichten, alle Hiragana und Katakana |
+| Lernstoff | 63 Stationen, 834 Wörter, 384 Sätze, 182 Kanji, 20 Geschichten, alle Hiragana und Katakana |
 | Schreiben | Zeichen mit dem Finger nachfahren, Strichfolge und Richtung werden geprüft |
 | Sprechen | Nachsprechen mit Spracherkennung, Rollen in Dialogen |
 | Lesen | Geschichten, Furigana zum Ein- und Ausblenden, Kanji-Lesungen |
 | Verstehen | Hörübungen, Diktat, Sätze bauen, Grammatik mit Begründung zu jeder Antwort |
+| Unterwegs | Sprachführer mit 84 Sätzen: anhören, groß zeigen, üben |
+| Prüfen | Probeprüfungen im Stil von JLPT N5 und N4 mit Zeit, Punkten und Fehlerliste (grobe Einschätzung, kein offizieller Test) |
 | Wiederholen | Karteikasten mit wachsenden Abständen, Verbformen-Trainer, Prüfung pro Linie |
 | Dranbleiben | Serie, Tagesziel, Münzen, Omikuji, Talisman als Serienschutz, Stempelheft, Abzeichen, Laden |
 
@@ -22,7 +24,7 @@ Der Daruma zeigt den Tag: Das linke Auge wird mit der ersten Übung bemalt (Seri
 - *Serie*: Daruma, Serie, Tagesziel und Woche, in mehreren Größen
 - *Wort des Tages*
 
-Die Widgets lesen den Stand der App direkt. Ab Android 8.
+Die Widgets lesen den Stand der App direkt. Ab Android 8. Die beiliegende Datei ist älter als `web/`: Shikoku-Linie, Sprachführer und Probeprüfungen kommen erst mit einem neuen Build hinein.
 
 **iPhone und iPad.** Apple erlaubt keine Installation einer App aus einer Datei. Deshalb zwei Teile:
 - Die App läuft im Browser oder, wenn du `web/` hostest, über *Teilen, Zum Home-Bildschirm* wie eine App.
@@ -45,7 +47,7 @@ ios-widget/   Widget für die Claude-App auf iPhone und iPad
 tools/        Prüfungen und Hilfsprogramme
 ```
 
-Neue Stationen kommen in `web/data/u*.js`. Die Schreibweise ist `{漢字|かんじ} = Bedeutung = Emoji`; Übungen entstehen daraus von selbst.
+Neue Stationen kommen in `web/data/u*.js`. Sprachführer und Lesetexte liegen in `reise.js` und `pruefung.js`. Die Schreibweise ist `{漢字|かんじ} = Bedeutung = Emoji`; Übungen entstehen daraus von selbst.
 
 ## Prüfen und bauen
 

@@ -2,7 +2,7 @@
 // Prüft die Inhalte, erzeugt Strichdaten (aus KanjiVG) und schneidet die Schriften zu.
 import fs from 'fs'; import vm from 'vm'; import path from 'path'; import {execFileSync} from 'child_process';
 const root = path.resolve(import.meta.dirname, '..'), web = root + '/web/';
-export const FILES = ['data/kana.js','data/u1.js','data/u2.js','data/u3.js','data/u4.js','data/u5.js','data/u6.js','data/kanji.js','data/stories.js','data/extras.js','js/text.js','js/content.js','js/verbs.js'];
+export const FILES = ['data/kana.js','data/u1.js','data/u2.js','data/u3.js','data/u4.js','data/u5.js','data/u6.js','data/u7.js','data/reise.js','data/pruefung.js','data/kanji.js','data/stories.js','data/extras.js','js/text.js','js/content.js','js/verbs.js'];
 export function load() { const ctx = {console}; ctx.window = ctx; vm.createContext(ctx);
   vm.runInContext(FILES.filter(f => fs.existsSync(web + f)).map(f => fs.readFileSync(web + f, 'utf8')).join('\n;'), ctx); return ctx.DX; }
 const DX = load(); const err = [];
@@ -19,9 +19,12 @@ for (const u of DX.units) {
 }
 for (const k of Object.values(DX.kanji)) { if (!k.u) err.push('Kanji keiner Station zugeordnet ' + k.k); if (k.ex.length < 3 || !k.tip) err.push('Kanji unvollständig ' + k.k); k.ex.forEach(e => { bare(e.jp, k.k); if (!e.de) err.push('Beispiel ' + k.k); }); if (!k.ex.some(e => DX.strip(e.jp).includes(k.k))) err.push('Beispiel ohne Zeichen ' + k.k); }
 for (const s of DX.stories) { if (!DX.unit[s.at]) err.push('Story ' + s.id); s.items.forEach(i => { if (i.jp) { bare(i.jp, s.id); if (!i.de || !s.cast[i.who]) err.push(`${s.id} ${i.jp}`); } else if (i.wrong.length < 2) err.push(s.id + i.q); }); }
+for (const p of DX.phrases) p.items.forEach(i => { bare(i.jp, p.id); if (!i.de) err.push('Sprachführer ' + i.jp); if (i.tip) bare(i.tip, p.id); });
+for (const l in DX.reads) DX.reads[l].forEach(r => { bare(r.jp, l); r.qs.forEach(q => { if (q.wrong.length !== 3 || q.wrong.includes(q.a)) err.push(`${l} Frage ${q.ask}`); }); });
+for (const u of DX.units) if (!DX.stationInfo[u.id]) err.push('Stationstext fehlt ' + u.id);
 if (DX.ime('konnichiwa', 1) !== 'こんにちわ' || DX.ime('gakkou') !== 'がっこう' || DX.ime('kin\'en', 1) !== 'きんえん' || DX.ime('onna') !== 'おんな' || DX.ime('matcha') !== 'まっちゃ') err.push('IME: ' + ['konnichiwa','gakkou',"kin'en",'onna','matcha'].map(x => DX.ime(x, 1)));
 const conj = (jp, f) => DX.plain(DX.conj(DX.verbs.find(v => DX.plain(v.jp) === jp), f));
-for (const [j, f, x] of [['行く','te','行って'],['泳ぐ','ta','泳いだ'],['買う','nai','買わない'],['来る','nai','来ない'],['帰る','te','帰って'],['待つ','pot','待てる'],['話す','masu','話します'],['する','vol','しよう'],['飲む','ba','飲めば'],['見る','pass','見られる']]) if (conj(j, f) !== x) err.push(`Form ${j} ${f}: ${conj(j, f)}`);
+for (const [j, f, x] of [['行く','te','行って'],['泳ぐ','ta','泳いだ'],['買う','nai','買わない'],['来る','nai','来ない'],['帰る','te','帰って'],['待つ','pot','待てる'],['話す','masu','話します'],['する','vol','しよう'],['飲む','ba','飲めば'],['見る','pass','見られる'],['書く','caus','書かせる'],['買う','caus','買わせる'],['食べる','caus','食べさせる'],['来る','caus','来させる'],['待つ','causpass','待たされる'],['話す','causpass','話させられる'],['する','causpass','させられる']]) if (conj(j, f) !== x) err.push(`Form ${j} ${f}: ${conj(j, f)}`);
 if (DX.romaji('{私|わたし} は {学校|がっこう} へ {行|い}きます') !== 'watashi wa gakkou e ikimasu') err.push('Romaji ' + DX.romaji('{私|わたし} は {学校|がっこう} へ {行|い}きます'));
 console.log(`Stationen ${DX.units.length}, Wörter ${DX.words.length}, Sätze ${DX.sents.length}, Lücken ${DX.units.reduce((a, u) => a + u.drills.length, 0)}, Kanji ${Object.keys(DX.kanji).length}, Geschichten ${DX.stories.length}`);
 if (err.length) { console.error(err.join('\n')); process.exitCode = 1; }

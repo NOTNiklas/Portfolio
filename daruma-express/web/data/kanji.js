@@ -154,4 +154,33 @@ DX.kanjiRaw = `
 北 = Norden = ホク = きた = Zwei Menschen sitzen Rücken an Rücken, um sich zu wärmen. = {北|きた}:Norden; {北海道|ほっかいどう}:Hokkaido; {北口|きたぐち}:Nordausgang
 客 = Gast = キャク = — = Jeder (各) ist unter diesem Dach (宀) willkommen. = お{客様|きゃくさま}:Kunde, Gast; {観光客|かんこうきゃく}:Tourist:in; {乗客|じょうきゃく}:Fahrgast
 様 = Herr, Frau (höflich) = ヨウ = さま = Baum, Schaf und Wasser: ein vornehmer Garten. = お{客様|きゃくさま}:Kunde; {田中様|たなかさま}:Herr oder Frau Tanaka; {様子|ようす}:Zustand
+部 = Teil, Abteilung = ブ = — = Rechts ein Hügel mit Dorf (阝): ein Teil des Landes. = {部長|ぶちょう}:Abteilungsleiter:in; {全部|ぜんぶ}:alles; {部屋|へや}:Zimmer
+屋 = Laden, Dach = オク = や = Unter dem Dach (尸) kommt man an (至): im Laden. = {本屋|ほんや}:Buchhandlung; {部屋|へや}:Zimmer; {屋台|やたい}:Imbissstand
+洗 = waschen = セン = あら(う) = Links Wasser (氵), rechts „vorher“ (先): Erst waschen, dann essen. = {洗|あら}う:waschen; {洗濯|せんたく}:Wäsche; お{手洗|てあら}い:Toilette
+重 = schwer = ジュウ,チョウ = おも(い) = Hoch aufgetürmte Last mit Rädern unten: schwer. = {重|おも}い:schwer; {重要|じゅうよう}:wichtig; {体重|たいじゅう}:Körpergewicht
+軽 = leicht = ケイ = かる(い) = Links ein Wagen (車), der wenig geladen hat. = {軽|かる}い:leicht; {軽食|けいしょく}:Imbiss; {手軽|てがる}:unkompliziert
+漢 = China, Han = カン = — = Wasser (氵) links: Der Han-Fluss gab der Dynastie den Namen. = {漢字|かんじ}:Kanji; {漢方薬|かんぽうやく}:chinesische Medizin; {漢和辞典|かんわじてん}:Kanji-Lexikon
+字 = Schriftzeichen = ジ = — = Ein Kind (子) unter dem Dach lernt schreiben. = {漢字|かんじ}:Kanji; {文字|もじ}:Buchstabe; {数字|すうじ}:Ziffer
+病 = krank = ビョウ = やまい = Das Krankenbett (疒) umrahmt den Patienten. = {病気|びょうき}:Krankheit; {病院|びょういん}:Krankenhaus; {病人|びょうにん}:Kranke:r
+院 = Einrichtung = イン = — = Links der Hügel (阝), rechts ein vollständiges (完) Haus: eine Anstalt. = {病院|びょういん}:Krankenhaus; {大学院|だいがくいん}:Graduiertenschule; {入院|にゅういん}する:ins Krankenhaus kommen
+医 = Medizin = イ = — = Ein Pfeil (矢) in einem Kasten: Der Arzt zieht ihn heraus. = {医者|いしゃ}:Arzt, Ärztin; {医学|いがく}:Medizin (Fach); {歯医者|はいしゃ}:Zahnarztpraxis
+走 = rennen = ソウ = はし(る) = Oben Erde (土), unten ein Fuß im weiten Schritt. = {走|はし}る:rennen; {走者|そうしゃ}:Läufer:in; {脱走|だっそう}:Flucht
+終 = enden = シュウ = お(わる) = Faden (糸) und Winter (冬): Das Jahr läuft aus. = {終|お}わる:enden; {終電|しゅうでん}:letzter Zug; {最終|さいしゅう}:letzte:r
+始 = anfangen = シ = はじ(める) = Links eine Frau (女), rechts eine Stütze (台): So fängt jedes Leben an. = {始|はじ}める:anfangen; {開始|かいし}:Beginn; {始発|しはつ}:erster Zug
+乗 = einsteigen = ジョウ = の(る) = Jemand steht oben auf einem Baum (木) wie auf einem Wagen. = {乗|の}る:einsteigen; {乗客|じょうきゃく}:Fahrgast; {乗車券|じょうしゃけん}:Fahrschein
+風 = Wind = フウ = かぜ = Ein Insekt (虫) im Luftzug eines Segels. = {風|かぜ}:Wind; {台風|たいふう}:Taifun; {和風|わふう}:japanischer Stil
+声 = Stimme = セイ = こえ = Oben ein Gelehrter (士), der laut vorträgt. = {声|こえ}:Stimme; {音声|おんせい}:Ton; {大声|おおごえ}:laute Stimme
+地 = Erde, Boden = チ,ジ = — = Links Erde (土): alles, worauf wir stehen. = {地図|ちず}:Landkarte; {地下鉄|ちかてつ}:U-Bahn; {地震|じしん}:Erdbeben
+図 = Zeichnung, Plan = ズ,ト = — = Ein Rahmen mit Strichen und Punkten: ein Lageplan. = {地図|ちず}:Landkarte; {図書館|としょかん}:Bibliothek; {図|ず}:Abbildung
+起 = aufstehen = キ = お(きる),お(こす) = Rennen (走) neben sich selbst (己): Raus aus den Federn! = {起|お}きる:aufstehen; {起|お}こす:wecken; {起立|きりつ}:Aufstehen!
+寝 = schlafen = シン = ね(る) = Unter dem Dach (宀) steht links ein Bett. = {寝|ね}る:schlafen; {寝室|しんしつ}:Schlafzimmer; {昼寝|ひるね}:Mittagsschlaf
+宿 = Unterkunft = シュク = やど = Unter einem Dach (宀) ist Platz für hundert (百) Menschen (亻). = {宿|やど}:Unterkunft; {宿題|しゅくだい}:Hausaufgabe; {下宿|げしゅく}:Zimmer zur Untermiete
+親 = Eltern, vertraut = シン = おや,した(しい) = Auf einem Baum stehen (立, 木) und Ausschau halten (見): So warten Eltern. = {親|おや}:Eltern, Elternteil; {両親|りょうしん}:beide Eltern; {親切|しんせつ}:hilfsbereit
+習 = lernen, üben = シュウ = なら(う) = Flügel (羽) über Weiß (白): Ein Küken übt das Fliegen. = {習|なら}う:lernen (bei jemandem); {練習|れんしゅう}:Übung; {習慣|しゅうかん}:Gewohnheit
+教 = lehren = キョウ = おし(える) = Links ein Kind (子) unter dem Alten (耂), rechts eine Hand mit Zeigestock. = {教|おし}える:lehren; {教室|きょうしつ}:Klassenzimmer; {教会|きょうかい}:Kirche
+室 = Raum = シツ = — = Unter dem Dach (宀) angekommen (至): im Zimmer. = {教室|きょうしつ}:Klassenzimmer; {寝室|しんしつ}:Schlafzimmer; {室内|しつない}:im Raum
+写 = abbilden = シャ = うつ(す) = Unter einer Haube wird etwas Zug um Zug kopiert. = {写真|しゃしん}:Foto; {写|うつ}す:abschreiben; {描写|びょうしゃ}:Beschreibung
+真 = wahr = シン = ま = Zehn (十) Augen (目) auf einem Tisch: So viele Zeugen irren nicht. = {写真|しゃしん}:Foto; {真|ま}ん{中|なか}:genau die Mitte; {真実|しんじつ}:Wahrheit
+問 = fragen = モン = と(う) = Ein Mund (口) im Tor (門): Wer ist da? = {問題|もんだい}:Aufgabe, Problem; {質問|しつもん}:Frage; {問|と}う:fragen
+題 = Thema = ダイ = — = Rechts eine Stirn (頁): Das Thema steht ganz oben. = {問題|もんだい}:Aufgabe, Problem; {宿題|しゅくだい}:Hausaufgabe; {話題|わだい}:Gesprächsthema
 `;

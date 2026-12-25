@@ -30,5 +30,7 @@ DX.stories = DX.storiesRaw.map(s => { const items = [];
   lines(s.t).forEach(l => { if (l[0] === '?') { const [q, a, w] = l.slice(2).split(' = '); items.push({q, a, wrong: w.split(',').map(x => x.trim())}); }
     else { const [who, rest] = l.split(' | '); const [jp, de] = rest.split(' = '); items.push({who, jp, de}); } });
   return {...s, items}; });
+DX.phrases = DX.phrasesRaw.map(([id, t, ch, raw]) => ({id, t, ch, items: lines(raw).map((l, n) => { const [jp, de, tip] = l.split(' = '); return {id: `r:${id}.${n}`, jp, de, tip: tip || ''}; })}));
+DX.reads = {}; for (const lv in DX.readRaw) DX.reads[lv] = DX.readRaw[lv].map(r => { const [jp, ...q] = lines(r); return {jp, qs: q.map(l => { const [ask, a, w] = l.slice(2).split(' = '); return {ask, a, wrong: w.split(',').map(x => x.trim())}; })}; });
 DX.allJP = [...DX.words.map(w => w.jp), ...DX.sents.map(s => s.jp), ...DX.stories.flatMap(s => s.items.filter(i => i.jp).map(i => i.jp)), ...Object.values(DX.kanji).flatMap(k => k.ex.map(e => e.jp))];
 })();

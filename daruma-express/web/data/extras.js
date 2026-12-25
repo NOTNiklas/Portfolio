@@ -56,6 +56,14 @@ m5 volcano Vor Kagoshima raucht der Vulkan Sakurajima fast täglich. Asche gehö
 m6 tree Auf Yakushima wachsen Zedern, die mehrere tausend Jahre alt sind.
 m7 palm Auf Amami lebt ein schwarzes Kaninchen, das es sonst fast nirgends gibt.
 m8 lion In Naha bewachen Shisa die Dächer: Löwenhunde, einer mit offenem, einer mit geschlossenem Maul.
+y1 bowl Takamatsu ist die Hauptstadt der Udon-Nudeln. Viele Lokale öffnen schon zum Frühstück.
+y2 torii Zum Schrein Konpira-san in Kotohira führen 785 Stufen, bis ganz oben sind es 1.368.
+y3 lantern Zum Awa Odori im August tanzt ganz Tokushima vier Tage lang durch die Straßen.
+y4 wave Unter der Brücke von Naruto drehen sich Meeresstrudel, die bis zu 20 Meter breit werden.
+y5 fish In Kochi brät man Bonito über Strohfeuer: außen geröstet, innen fast roh.
+y6 bridge Durch Nakamura fließt der Shimanto. Seine Brücken ohne Geländer liegen bei Hochwasser unter Wasser.
+y7 castle Uwajima ist bekannt für seine Burg, für Perlen und für Stierkämpfe, bei denen Bulle gegen Bulle antritt.
+y8 onsen Das Badehaus von Dogo Onsen wurde 1894 gebaut. Die Quelle selbst ist schon in uralten Schriften erwähnt.
 `.trim().split('\n').reduce((o, l) => { const [, id, m, t] = l.match(/^(\S+) (\S+) (.+)$/); o[id] = {m, t}; return o; }, {});
 DX.proverbs = [
 ['{七転|ななころ}び{八起|やお}き','Siebenmal hinfallen, achtmal aufstehen.','Das Motto des Daruma. Aufgeben gilt nicht.'],
@@ -90,7 +98,8 @@ DX.achDefs = [
 ['hira','Hiragana-Meister:in','Hol alle Stempel der Hiragana-Linie', s => DX.stampCount('hi'), 10],
 ['kata','Katakana-Meister:in','Hol alle Stempel der Katakana-Linie', s => DX.stampCount('ka'), 5],
 ['tokyo','Ringlinie komplett','Hol alle Stempel der Tokio-Ringlinie', s => DX.stampCount('ya'), 8],
-['all','Ganz Japan','Hol alle 55 Stempel', s => DX.stampCount(), 55],
+['shiko','Feinschliff','Hol alle Stempel der Shikoku-Linie', s => DX.stampCount('sh'), 8],
+['all','Ganz Japan','Hol alle 63 Stempel', s => DX.stampCount(), 63],
 ['perf1','Makellos','Schaffe einen Abschnitt ohne Fehler', s => s.stat.perfect, 1],
 ['perf25','Perfektionist:in','Schaffe 25 Abschnitte ohne Fehler', s => s.stat.perfect, 25],
 ['combo20','Im Fluss','20 richtige Antworten am Stück', s => s.stat.maxCombo, 20],
@@ -105,7 +114,11 @@ DX.achDefs = [
 ['words100','Wortschatz 100','Lerne 100 Wörter', s => DX.learned('v:'), 100],
 ['words500','Wortschatz 500','Lerne 500 Wörter', s => DX.learned('v:'), 500],
 ['story5','Leseratte','Lies 5 Geschichten', s => Object.keys(s.stories).length, 5],
-['story14','Bücherwurm','Lies alle 14 Geschichten', s => Object.keys(s.stories).length, 14],
+['story14','Bücherwurm','Lies 14 Geschichten', s => Object.keys(s.stories).length, 14],
+['story20','Bibliothekar:in','Lies alle 20 Geschichten', s => Object.keys(s.stories).length, 20],
+['mock5','Prüfungsreif N5','Erreiche 80 Punkte in der Probeprüfung N5', s => s.hi.n5 >= 80 ? 1 : 0, 1],
+['mock4','Prüfungsreif N4','Erreiche 90 Punkte in der Probeprüfung N4', s => s.hi.n4 >= 90 ? 1 : 0, 1],
+['phrase30','Reisefertig','Beantworte 30 Fragen im Sprachführer', s => s.stat.phrase || 0, 30],
 ['game1','Spielkind','Erreiche 300 Punkte im Kana-Regen', s => s.hi.rain || 0, 300],
 ['come','Achtmal aufgestanden','Rette eine Serie mit der Aufholjagd', s => s.stat.comeback, 1],
 ['owl','Nachteule','Lerne nach 23 Uhr', s => s.stat.night, 1],

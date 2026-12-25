@@ -11,26 +11,28 @@ DX.play = o => {
   host.style.setProperty('--line', o.color || 'var(--red)');
   host.innerHTML = `<header class="phead"><button class="ib" data-q="quit" aria-label="Übung verlassen">${icon('x')}</button><div class="track" role="progressbar" aria-label="Fortschritt" aria-valuemin="0" aria-valuemax="100"><i></i><b>${icon('train')}</b></div><span class="combo" aria-live="polite"></span></header><main class="pbody" tabindex="-1"></main><footer class="pfoot"></footer>`;
   $('[data-q=quit]', host).onclick = quit; DX.audio.sfx('door'); step();
+  if (P.mock) { const me = P, tick = () => { if (P !== me) return clearInterval(iv); const s = Math.max(0, Math.round((me.t0 + me.mock * 6e4 - Date.now()) / 1000)); $('.combo').textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')}`; if (!s && !me.over && $('#cere').hidden) { me.i = me.queue.length; DX.closeSheet(); DX.toast('Die Zeit ist um.'); step(); } }, iv = setInterval(tick, 1000); tick(); }
 };
 DX.playing = () => !!P; DX.current = () => P && P.queue[P.i];
 function quit() { if (P && P.i > 0 && !P.asking) { P.asking = 1; DX.sheet(`<h2>Wirklich aussteigen?</h2><p>Dein Fortschritt in dieser Übung geht verloren.</p><div class="row"><button class="btn" data-close>Weiterlernen</button><button class="btn ghost" id="qx">Aussteigen</button></div>`, () => P && (P.asking = 0)); $('#qx').onclick = () => { DX.closeSheet(); close(); }; } else close(); }
 DX.quitPlayer = quit;
 function close() { DX.audio.stop(); DX.audio.stopListen(); P = null; $('#player').hidden = true; $('#player').innerHTML = ''; document.body.classList.remove('playing'); DX.render(); }
 DX.closePlayer = close;
-function bar() { const p = Math.round(100 * P.i / P.queue.length), t = $('.track'); if (!t) return; t.style.setProperty('--p', p + '%'); t.setAttribute('aria-valuenow', p); $('.combo').textContent = P.combo >= 3 ? `${P.combo} am Stück` : ''; }
+function bar() { const p = Math.round(100 * P.i / P.queue.length), t = $('.track'); if (!t) return; t.style.setProperty('--p', p + '%'); t.setAttribute('aria-valuenow', p); if (!P.mock) $('.combo').textContent = P.combo >= 3 ? `${P.combo} am Stück` : ''; }
 function foot(html, cls = '') { const f = $('.pfoot'); f.className = 'pfoot ' + cls; f.innerHTML = html; }
 function step() {
   bar(); if (P.i >= P.queue.length) return end();
   const e = P.queue[P.i], b = $('.pbody'); P.done = false; b.scrollTop = 0; b.innerHTML = ''; const d = document.createElement('div'); d.className = 'exer x-' + e.t; b.append(d);
   R[e.t](e, d); if (e.auto && e.say) setTimeout(() => DX.audio.say(e.say), 250);
-  else if (DX.st.S.set.auto && e.say && e.big && e.t === 'choice' && !e.listen && !/Lücke|Form|liest man|Aussprache/.test(e.ask)) setTimeout(() => DX.audio.say(e.say), 250);
+  else if (DX.st.S.set.auto && !P.mock && e.say && e.big && e.t === 'choice' && !e.listen && !/Lücke|Form|liest man|Aussprache/.test(e.ask)) setTimeout(() => DX.audio.say(e.say), 250);
 }
 const next = () => { P.i++; step(); };
-const head = e => `<h1 class="ask">${e.ask}</h1>${e.listen ? `<div class="hear"><button class="play" data-say="${esc(e.say)}" aria-label="Anhören">${icon('sound')}</button><button class="play slow" data-say="${esc(e.say)}" data-rate="0.55" aria-label="Langsam anhören">${icon('slow')}</button></div>` : ''}${e.big ? `<div class="big ${e.big.length < 40 && !/<ruby/.test(e.big) ? 'xl' : ''}">${e.say && !e.listen && !/Lücke|Form|liest man|Aussprache/.test(e.ask) ? `<button class="sayb" data-say="${esc(e.say)}" aria-label="Anhören">${icon('sound')}</button>` : ''}<div lang="ja">${e.big}${DX.showRomaji() && e.rom && !/Aussprache|Form/.test(e.ask) ? `<small class="rom">${esc(e.rom)}</small>` : ''}</div></div>` : ''}${e.text ? `<p class="src">${esc(e.text)}</p>` : ''}${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}`;
-const checkBtn = (label = 'Prüfen', dis = true) => foot(`<button class="btn wide" id="chk" ${dis ? 'disabled' : ''}>${label}</button>`);
+const head = e => `${e.passage ? `<div class="passage" lang="ja">${e.passage}</div>` : ''}<h1 class="ask">${e.ask}</h1>${e.listen ? `<div class="hear"><button class="play" data-say="${esc(e.say)}" aria-label="Anhören">${icon('sound')}</button><button class="play slow" data-say="${esc(e.say)}" data-rate="0.55" aria-label="Langsam anhören">${icon('slow')}</button></div>` : ''}${e.big ? `<div class="big ${e.big.length < 40 && !/<ruby/.test(e.big) ? 'xl' : ''}">${e.say && !P.mock && !e.listen && !/Lücke|Form|liest man|Aussprache/.test(e.ask) ? `<button class="sayb" data-say="${esc(e.say)}" aria-label="Anhören">${icon('sound')}</button>` : ''}<div lang="ja">${e.big}${DX.showRomaji() && !P.mock && e.rom && !/Aussprache|Form/.test(e.ask) ? `<small class="rom">${esc(e.rom)}</small>` : ''}</div></div>` : ''}${e.text ? `<p class="src">${esc(e.text)}</p>` : ''}${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}`;
+const checkBtn = (label = P.mock ? 'Weiter' : 'Prüfen', dis = true) => foot(`<button class="btn wide" id="chk" ${dis ? 'disabled' : ''}>${label}</button>`);
 // Auswertung
 function judge(e, ok, extra = '') {
   if (P.done) return; P.done = true; P.total++;
+  if (P.mock) { e.got = ok; if (ok) { P.right++; P.xp += 2; } if (e.id) DX.st.grade(e.id, ok); return next(); }   // Prüfung: Auflösung erst am Ende
   const retry = e.retry; if (ok) { if (!retry) P.right++; P.combo++; P.maxCombo = Math.max(P.maxCombo, P.combo); P.xp += retry ? 1 : 2; } else { P.combo = 0; P.wrong.push(e); if (retry) {} }
   if (retry) P.total--;
   if (e.id && !(retry && ok)) DX.st.grade(e.id, ok);
@@ -54,8 +56,8 @@ const R = {
   },
   choice(e, d) {
     d.innerHTML = head(e) + `<div class="opts ${e.grid || e.pic ? 'grid' : ''} ${e.pic ? 'pic' : ''}" role="group">${e.opts.map((o, i) => `<button class="opt" data-i="${i}"><span class="n">${i + 1}</span><span>${o.html}</span></button>`).join('')}</div>`;
-    let sel = -1; checkBtn(); $$('.opt', d).forEach(b => b.onclick = () => { if (P.done) return; sel = +b.dataset.i; $$('.opt', d).forEach(x => x.setAttribute('aria-pressed', x === b)); if (e.opts[sel].say && !e.listen) DX.audio.say(e.opts[sel].say); $('#chk').disabled = false; });
-    $('#chk').onclick = () => { $$('.opt', d).forEach((x, i) => x.classList.add(e.opts[i].ok ? 'good' : i === sel ? 'bad' : 'dim')); judge(e, !!e.opts[sel].ok); };
+    let sel = -1; checkBtn(); $$('.opt', d).forEach(b => b.onclick = () => { if (P.done) return; sel = +b.dataset.i; $$('.opt', d).forEach(x => x.setAttribute('aria-pressed', x === b)); if (e.opts[sel].say && !e.listen && !P.mock) DX.audio.say(e.opts[sel].say); $('#chk').disabled = false; });
+    $('#chk').onclick = () => { $$('.opt', d).forEach((x, i) => P.mock || x.classList.add(e.opts[i].ok ? 'good' : i === sel ? 'bad' : 'dim')); judge(e, !!e.opts[sel].ok); };
   },
   build(e, d) {
     d.innerHTML = head(e) + `<div class="line" aria-label="Deine Antwort"></div><div class="bank"></div>`; const L = $('.line', d), B = $('.bank', d); checkBtn();
@@ -110,14 +112,14 @@ const R = {
   },
 };
 function end() {
-  const q = P, ms = Date.now() - q.t0; let acc = q.total ? q.right / q.total : 1; let pass = !q.exam || acc >= .8;
+  if (P.over) return; P.over = true; if (P.mock) P.total = P.queue.length; const q = P, ms = Date.now() - q.t0; let acc = q.total ? q.right / q.total : 1; let pass = !q.exam || acc >= .8;
   $('.track').style.setProperty('--p', '100%');
   if (!pass) { DX.audio.sfx('no'); DX.st.save(); $('.pbody').innerHTML = `<div class="endc">${DX.daruma({mood:'fallen', cls:'tilt'})}<h1>${q.right} von ${q.total} richtig</h1><p>Für den Stempel brauchst du 80 Prozent. ${ruby('{七転|ななころ}び{八起|やお}き')}: siebenmal fallen, achtmal aufstehen.</p></div>`; foot(`<div class="row"><button class="btn ghost" id="e1">Zurück</button><button class="btn" id="e2">Noch einmal</button></div>`); $('#e1').onclick = close; $('#e2').onclick = () => DX.play({...q, queue:q.again()}); return; }
   let xp = Math.max(5, q.xp) + (q.exam ? 20 : 0) + (acc === 1 && q.total >= 5 ? 10 : 0) + Math.min(10, q.maxCombo / 2 | 0);
   let stamp = null; if (q.lesson) { const S = DX.st.S, k = q.lesson.key, o = S.lessons[k] || {n:0, best:0}; if (o.n) xp = Math.ceil(xp * .6); S.lessons[k] = {n:o.n + 1, best:Math.max(o.best, Math.round(acc * 100))};
     if (q.exam) { DX.lessons(q.lesson.u).forEach(l => S.lessons[l.key] = S.lessons[l.key] || {n:1, best:0}); if (!S.stamps[q.lesson.u.id]) { S.stamps[q.lesson.u.id] = DX.st.dayStr(); S.coins += 30; stamp = q.lesson.u; } } }
-  const ev = DX.st.finish({xp, right:q.right, total:q.total, maxCombo:q.maxCombo, ms, kind:q.kind}); q.onEnd?.(ev, acc);
-  DX.ceremony({ev, acc, ms, q, stamp}, close);
+  q.before?.(q); const ev = DX.st.finish({xp, right:q.right, total:q.total, maxCombo:q.maxCombo, ms, kind:q.kind}); q.onEnd?.(ev, acc);
+  DX.ceremony({ev, acc, ms, q, stamp}, () => { close(); q.after?.(q); });
 }
 document.addEventListener('keydown', ev => { if (!P || $('#sheet:not([hidden])')) return; const e = P.queue[P.i];
   if (ev.key === 'Enter' && !ev.target.closest('button')) { const b = $('.pfoot #nx, .pfoot #chk'); if (b && !b.disabled) { ev.preventDefault(); b.click(); } }

@@ -262,7 +262,7 @@ d:`{先生|せんせい} ＿ {褒|ほ}められました = に = を,が,で = I
 {英語|えいご} は {世界中|せかいじゅう} で {話|はな}＿ います = されて = して,せて,しれて = Englisch wird auf der ganzen Welt gesprochen.`,
 f:'pass'});
 U({id:'m8',line:'ky',st:'{那覇|なは}',ro:'Naha',title:'Höflichkeitssprache',k:'客様',
-g:`Endstation! In Läden, Hotels und Firmen hörst du **{敬語|けいご}**, die Höflichkeitssprache. Es gibt zwei Richtungen:
+g:`In Läden, Hotels und Firmen hörst du **{敬語|けいご}**, die Höflichkeitssprache. Es gibt zwei Richtungen:
 | neutral | ehrend (über andere) | bescheiden (über mich) |
 | {行|い}く, {来|く}る, いる | いらっしゃる | {参|まい}る, おる |
 | {食|た}べる, {飲|の}む | {召|め}し{上|あ}がる | いただく |

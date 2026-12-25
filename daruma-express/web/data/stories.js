@@ -143,4 +143,73 @@ A | {目|め} が {一|ひと}つ しか ない ね = Er hat ja nur ein Auge.
 K | {夢|ゆめ} が {叶|かな}ったら 、 もう {一|ひと}つ {描|か}く ん だ = Wenn dein Traum wahr wird, malst du das zweite.
 ? Wann malt man das zweite Auge? = wenn der Wunsch erfüllt ist = an Neujahr,sofort
 A | じゃあ 、 また {日本|にほん} に {来|く}る とき に {描|か}く ね = Dann male ich es, wenn ich wieder nach Japan komme.`},
+{id:'st15',at:'s1',title:'Momotaro, der Pfirsichjunge',jp:'{桃太郎|ももたろう}',scene:'Ein altes Märchen aus Okayama',cast:{E:'Erzähler',O:'Großmutter',M:'Momotaro'},t:`
+E | {昔|むかし} 、 おじいさん と おばあさん が いました = Es waren einmal ein alter Mann und eine alte Frau.
+E | おばあさん は {川|かわ} で {大|おお}きい {桃|もも} を {見|み}ました = Die alte Frau sah am Fluss einen großen Pfirsich.
+O | {大|おお}きい {桃|もも} です ね 。 {家|いえ} で {食|た}べましょう = Was für ein großer Pfirsich! Essen wir ihn zu Hause.
+? Wo findet die Großmutter den Pfirsich? = am Fluss = im Wald,auf dem Markt
+E | {桃|もも} の {中|なか} に {男|おとこ} の {子|こ} が いました = In dem Pfirsich war ein Junge.
+O | {名前|なまえ} は {桃太郎|ももたろう} です = Er soll Momotaro heißen.
+M | {鬼|おに} の {島|しま} へ {行|い}きます = Ich gehe zur Insel der Dämonen.
+O | この きびだんご を {持|も}って {行|い}って ください = Nimm bitte diese Hirseklöße mit.
+? Was bekommt Momotaro mit auf den Weg? = Hirseklöße = ein Schwert,Geld
+E | {犬|いぬ} と {猿|さる} と {鳥|とり} も {一緒|いっしょ} に {行|い}きました = Ein Hund, ein Affe und ein Vogel gingen auch mit.
+E | そして 、 {鬼|おに} に {勝|か}ちました = Und sie besiegten die Dämonen.
+? Wie viele Tiere begleiten ihn? = drei = zwei,vier`},
+{id:'st16',at:'n3',title:'Die Schirmhüte der Jizo',jp:'{笠地蔵|かさじぞう}',scene:'Ein altes Märchen, Silvester im Schnee',cast:{E:'Erzähler',M:'Großvater',F:'Großmutter'},t:`
+E | {昔|むかし} 、 とても {貧|まず}しい おじいさん と おばあさん が いました = Es waren einmal ein sehr armer alter Mann und eine alte Frau.
+M | {町|まち} で {笠|かさ} を {売|う}って 、 お{餅|もち} を {買|か}って くる よ = Ich verkaufe in der Stadt Strohhüte und kaufe Reiskuchen.
+E | でも 、 {一|ひと}つ も {売|う}れませんでした = Aber er verkaufte keinen einzigen.
+? Was wollte der Großvater verkaufen? = Strohhüte = Reiskuchen,Brennholz
+E | {帰|かえ}り{道|みち} 、 {雪|ゆき} の {中|なか} に お{地蔵|じぞう}さん が {六|むっ}つ {立|た}って いました = Auf dem Heimweg standen sechs Jizo-Figuren im Schnee.
+M | {寒|さむ}い でしょう 。 この {笠|かさ} を どうぞ = Ihr friert bestimmt. Nehmt bitte diese Hüte.
+E | おじいさん は {笠|かさ} を {全部|ぜんぶ} あげて しまいました = Der Großvater verschenkte alle Hüte.
+F | それ は いい こと を しました ね = Das hast du gut gemacht.
+? Wie reagiert die Großmutter? = Sie lobt ihn = Sie schimpft,Sie weint
+E | その {夜|よる} 、 {家|いえ} の {前|まえ} に お{餅|もち} や {野菜|やさい} が たくさん ありました = In jener Nacht lagen vor dem Haus viele Reiskuchen und Gemüse.
+? Wer hat die Geschenke wohl gebracht? = die Jizo-Figuren = die Nachbarn,der Händler`},
+{id:'st17',at:'y1',title:'Der verlorene Pass',jp:'パスポート が ない',scene:'Am Flughafen von Takamatsu',cast:{A:'Anna',P:'Beamter'},t:`
+A | すみません 、 パスポート を {落|お}として しまいました = Entschuldigung, ich habe leider meinen Pass verloren.
+P | いつ {落|お}としました か = Wann haben Sie ihn verloren?
+A | さっき トイレ に {行|い}った {時|とき} だ と {思|おも}います = Ich glaube, vorhin, als ich auf der Toilette war.
+? Wo hat Anna den Pass vermutlich verloren? = auf der Toilette = im Taxi,im Flugzeug
+P | {名前|なまえ} を {書|か}いて いただけません か = Könnten Sie bitte Ihren Namen aufschreiben?
+A | はい 。 コピー は {取|と}って おきました = Ja. Eine Kopie habe ich vorher gemacht.
+P | それ は よかった です 。 あ 、 これ です か = Das ist gut. Oh, ist es dieser hier?
+A | それ です 。 {本当|ほんとう} に ありがとう ございます = Ja, genau! Vielen, vielen Dank.
+? Was hatte Anna vorsorglich gemacht? = eine Kopie = ein Foto vom Beamten,eine Anzeige`},
+{id:'st18',at:'y3',title:'Der Tanz im August',jp:'{阿波|あわ}おどり',scene:'Eine Übungshalle in Tokushima',cast:{L:'Lehrerin',T:'Tom'},t:`
+L | {手|て} を もっと {上|うえ} に {上|あ}げて ください = Nehmen Sie die Hände bitte höher.
+T | {難|むずか}しい です ね 。 {足|あし} も {動|うご}かす ん です か = Schwierig. Muss ich auch die Füße bewegen?
+L | はい 。 でも 、 {毎日|まいにち} {練習|れんしゅう}すれば {踊|おど}れる ように なります よ = Ja. Aber wenn Sie jeden Tag üben, können Sie es bald tanzen.
+? Was rät die Lehrerin? = jeden Tag zu üben = Musik zu hören,eine Pause zu machen
+T | {八月|はちがつ} の {祭|まつ}り で {踊|おど}る ために {来|き}ました = Ich bin gekommen, um beim Fest im August zu tanzen.
+L | じゃあ 、 あと {二週間|にしゅうかん} です ね = Dann haben Sie noch zwei Wochen.
+? Wie viel Zeit bleibt Tom? = zwei Wochen = zwei Tage,zwei Monate
+T | {間|ま}に{合|あ}わない かもしれません = Vielleicht schaffe ich es nicht rechtzeitig.
+L | {大丈夫|だいじょうぶ} 。 {踊|おど}る {人|ひと} も {見|み}る {人|ひと} も {楽|たの}しければ いい ん です = Keine Sorge. Hauptsache, Tänzer und Zuschauer haben Spaß.`},
+{id:'st19',at:'y5',title:'Das leere Haus',jp:'{誰|だれ}も いない {家|いえ}',scene:'Spätabends auf dem Land in Kochi',cast:{K:'Ken',A:'Anna'},t:`
+A | この {家|いえ} 、 {誰|だれ}も いない みたい だ ね = In diesem Haus scheint niemand zu sein.
+K | でも 、 {中|なか} から {声|こえ} が {聞|き}こえる よ = Aber von drinnen hört man eine Stimme.
+A | {怖|こわ}い 。 {帰|かえ}ろう よ = Gruselig. Lass uns gehen!
+? Was hört Ken? = eine Stimme = Musik,einen Hund
+K | {待|ま}って 。 {窓|まど} が {開|あ}いて いる = Warte. Das Fenster ist offen.
+A | あれ 、 {何|なに} か {光|ひか}って いる = Nanu, da leuchtet etwas.
+K | なんだ 、 テレビ が ついた まま だ = Ach so, der Fernseher ist noch an.
+? Woher kam die Stimme? = aus dem Fernseher = von einem Geist,vom Nachbarn
+A | びっくりした 。 でも 、 どうして {誰|だれ}も いない の = Hab ich mich erschreckt. Aber warum ist keiner da?
+K | お{祭|まつ}り に {行|い}った らしい よ 。 ほら 、 {花火|はなび} だ = Die sind wohl zum Fest gegangen. Schau, Feuerwerk!
+? Wo sind die Bewohner wohl? = auf dem Fest = im Urlaub,im Bett`},
+{id:'st20',at:'y8',title:'Im ältesten Bad',jp:'{道後|どうご} の {湯|ゆ}',scene:'Am Empfang von Dogo Onsen',cast:{A:'Anna',F:'Frau am Empfang'},t:`
+F | いらっしゃいませ 。 お{一人様|ひとりさま} です か = Willkommen. Sind Sie allein?
+A | はい 。 {入|はい}り{方|かた} を {教|おし}えて いただけません か = Ja. Könnten Sie mir erklären, wie man badet?
+F | まず {体|からだ} を {洗|あら}って から 、 お{湯|ゆ} に {入|はい}って ください = Waschen Sie sich bitte zuerst, und gehen Sie dann ins Wasser.
+? Was macht man zuerst? = sich waschen = ins Wasser gehen,Tee trinken
+F | タオル は お{湯|ゆ} に {入|い}れない ように して ください = Achten Sie bitte darauf, das Handtuch nicht ins Wasser zu tauchen.
+A | わかりました 。 {写真|しゃしん} を {撮|と}って も いい です か = Verstanden. Darf ich fotografieren?
+F | {申|もう}し{訳|わけ}ありません 。 {中|なか} では ご{遠慮|えんりょ} ください = Es tut mir leid. Drinnen bitte nicht.
+? Was ist drinnen nicht erlaubt? = fotografieren = reden,Tee trinken
+A | では 、 {外|そと} で {撮|と}らせて ください = Dann lassen Sie mich bitte draußen fotografieren.
+F | もちろん です 。 {私|わたし} が お{撮|と}り しましょう か = Natürlich. Soll ich ein Foto von Ihnen machen?
+A | ありがとう ございます 。 いい {旅|たび} の {終|お}わり です = Vielen Dank. Ein schönes Ende für eine Reise.`},
 ];
