@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="App" parent="android:Theme.Material.Light.NoActionBar"><item name="android:colorAccent">#D02338</item><item name="android:windowBackground">@color/bg</item><item name="android:statusBarColor">@color/bg</item><item name="android:navigationBarColor">@color/bar</item><item name="android:windowLightStatusBar">true</item></style>
+  <color name="bg">#FFFFFF</color><color name="bar">#1B1F3B</color><color name="bar_fix">#1B1F3B</color><color name="icon">#F6C445</color>
+  <dimen name="w_rail">2dp</dimen><dimen name="w_radius">22dp</dimen><dimen name="w_inner">14dp</dimen>
+</resources>

@@ -35,8 +35,9 @@ function romajiWord(w) {
 }
 const PARTICLE = {'は':'wa','へ':'e','を':'o','では':'dewa','には':'niwa','とは':'towa','へは':'ewa'};
 const WHOLE = {'こんにちは':'konnichiwa','こんばんは':'konbanwa','それでは':'soredewa'};
+// 歯 und 葉 werden „ha“ gelesen; nur ein は ohne Kanji ist die Partikel „wa“
 function romaji(s) {
-  return reading(s).split(' ').map(t => PARTICLE[t] || WHOLE[t] || romajiWord(t)).join(' ')
+  return reading(s.replace(/(^| )\{[^{}|]*\|([はへ])\}(?=[ 、。]|$)/g, '$1\u200b$2')).split(' ').map(t => PARTICLE[t] || WHOLE[t] || romajiWord(t.replace('\u200b', ''))).join(' ')
     .replace(/ ([、。])/g, '$1').replace(/、/g, ',').replace(/。/g, '.').replace(/では arimasen/g, 'dewa arimasen');
 }
 // Romaji-Eingabe zu Hiragana

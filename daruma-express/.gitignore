@@ -3,3 +3,9 @@ android/build/
 android/app/build/
 android/local.properties
 ios-widget/sheets/
+ios-widget/*.svg
+ios-widget/.rounds.json
+ios-widget/kept/
+ios-widget/start.js
+ios-widget/index.html
+ios-widget/preview.json

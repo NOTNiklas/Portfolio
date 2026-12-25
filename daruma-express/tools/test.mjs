@@ -27,7 +27,7 @@ await p.evaluate(() => {
     if (e.t === 'info' || e.t === 'card') { chk(); return e.t; }
     if (e.t === 'choice') { const ok = e.opts.filter(o => o.ok).length, h = e.opts.map(o => o.html); if (ok !== 1) bad(tag + ' hat ' + ok + ' richtige'); if (new Set(h).size !== h.length) bad(tag + ' doppelte Antworten ' + h.join(' / ')); if (h.length < 3) bad(tag + ' nur ' + h.length + ' Antworten'); const i = e.opts.findIndex(o => !!o.ok === right); $$('.opt')[i].click(); chk(); }
     if (e.t === 'build') { const used = new Set(), T = $$('.bank .tok'); for (const w of right ? e.ans : [e.bank.find(x => !e.ans.includes(x)) || e.ans[0]]) { const i = e.bank.findIndex((x, k) => x === w && !used.has(k)); if (i < 0) { bad(tag + ' Baustein fehlt ' + w); break; } used.add(i); T.find(t => +t.dataset.i === i).click(); } overflow(tag + ' gelegt'); chk(); }
-    if (e.t === 'type') { const t = $('#tin'); t.value = right ? (Math.random() < .5 ? DX.romaji(e.ans[0]).replace(/ /g, '') : e.ans.at(-1)) : 'xx'; t.oninput(); chk(); }
+    if (e.t === 'type') { const t = $('#tin'); t.value = right ? (Math.random() < .5 ? (/ /.test(e.ans[0]) ? DX.romaji(e.ans[0]) : DX.romajiWord(e.ans[0])).replace(/ /g, '') : e.ans.at(-1)) : 'xx'; t.oninput(); chk(); }
     if (e.t === 'num') { for (const k of right ? String(e.n) : '7777777') $(`[data-k="${k}"]`).click(); chk(); }
     if (e.t === 'pairs') { if (!right) for (let k = 0; k < 3; k++) { const a = $('.pa[data-s=a]:not(.gone)'); a.click(); $$('.pa[data-s=b]').find(x => x.dataset.id !== a.dataset.id).click(); } for (const x of e.items) $$('.pa').filter(y => y.dataset.id === x.id).forEach(y => y.click()); }
     if (e.t === 'draw') await drawChar(right ? 0 : 99);

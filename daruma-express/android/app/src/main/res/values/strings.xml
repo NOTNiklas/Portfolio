@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="app_name">Daruma Express</string>
+  <string name="w_streak">Serie und Tagesziel</string>
+  <string name="w_streak_d">Dein Daruma, deine Serie und die nächste Übung.</string>
+  <string name="w_word">Wort des Tages</string>
+  <string name="w_word_d">Jeden Tag ein japanisches Wort.</string>
+  <string name="s_lesson">Weiterfahren</string>
+  <string name="s_review">Wiederholen</string>
+  <string name="ch_name">Tägliche Erinnerung</string>
+  <string name="p_count">12</string><string name="p_days">Tage in Folge</string><string name="p_msg">Mal mir das erste Auge!</string>
+  <string name="p_word">桜</string><string name="p_kana">さくら</string><string name="p_de">Kirschblüte</string><string name="p_due">8 wiederholen</string>
+</resources>
